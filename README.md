@@ -24,9 +24,9 @@ Specifikacija predviđa tri uloge:
 | Dokument | Opis |
 |---|---|
 | [Plan rada](<Plan rada – IS maloprodajnog butika garderobe.pdf>) | Faze, rokovi, rizici i kriterijumi uspeha |
-| [Projektni zahtev](zahtevi/Projektni_zahtev_dopunjen.pdf) | Specifikacija prema ISO/IEC/IEEE 29148 |
-| [Funkcionalni zahtev](zahtevi/Funkcionalni_zahtev_dopunjen.pdf) | Zahtevi po modulima i matrica pristupa |
-| [IDEF0 dijagrami](IFD0/IDEF0_butik_garderobe_kompletno.pdf) | Model poslovnih procesa |
+| [Projektni zahtev](/zahtevi/Projektni_zahtev_dopunjen.pdf) | Specifikacija prema ISO/IEC/IEEE 29148 |
+| [Funkcionalni zahtev](/zahtevi/Funkcionalni_zahtev_dopunjen.pdf) | Zahtevi po modulima i matrica pristupa |
+| [IDEF0 dijagrami](/IDEF0/IDEF0_butik_garderobe_kompletno.pdf) | Model poslovnih procesa |
 | [SSA dijagrami](SSA/SSA_butik_garderobe_dopunjen.pdf) | Strukturna sistemska analiza |
 
 ## 🗂️ Struktura repozitorijuma
