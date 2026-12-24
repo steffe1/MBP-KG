@@ -45,7 +45,7 @@ MBP-KG/
 | Član | Uloga |
 |---|---|
 | Stefan Jovanović | Menadžer projekta |
-| Nikola Stevanović | Član tima |
-| Ognjen Anđelković | Član tima |
+| Nikola Stevanović | Arhitekta rešenja / softvera, poslovni analitičar |
+| Ognjen Anđelković | Sistemski analitičar, tehnički pisac |
 
 **Predmetni profesor:** Saša Stamenović
