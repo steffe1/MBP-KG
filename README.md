@@ -9,8 +9,7 @@ Butik prodaje garderobu za decu i odrasle, obuću i aksesoare na dva sprata. Cil
 
 ## 🎨 Dizajn
 
-Korisnički interfejs sistema dizajniran je u Figmi. Ovaj repozitorijum ne sadrži implementiranu aplikaciju, već dokumentaciju analize i projektovanja.
-
+Korisnički interfejs sistema dizajniran je u Figmi.
 ## 🔐 Korisničke uloge
 
 Specifikacija predviđa tri uloge:
